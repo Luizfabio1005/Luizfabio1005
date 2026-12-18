@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá, eu sou o Luiz 👋
 
-<!--
-**Luizfabio1005/Luizfabio1005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Sistemas Junior, apaixonado por tecnologia, dados e automação com IA.
 
-Here are some ideas to get you started:
+💼 Analista de Sistemas Junior na Cataguases  
+📊 Experiência com Business Intelligence, Dados e Desenvolvimento Web  
+🤖 Explorando Agentes de IA (Claude Code, MCPs) no dia a dia  
+📍 Cataguases, MG - Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Linguagens e Tecnologias
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,nextjs,postgres,prisma,git,github" />
+
+### 📫 Como me encontrar
+
+[LinkedIn](https://www.linkedin.com/in/luizfabiodeoliveirajr/)
